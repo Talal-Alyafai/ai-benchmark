@@ -1,64 +1,57 @@
-# 🤖 AI & ML Machine Readiness Benchmark v3.0
+# 🤖 AI & ML Machine Readiness Benchmark
 
-> **Is your machine ready for AI?**  
-> Cross-platform benchmark for ML, Deep Learning, LLMs, and Agentic AI.
+Discover how well your machine handles AI · Machine Learning · LLMs · Agentic AI
 
-## Live Demo
-🔗 **[Try it online →](https://your-app.streamlit.app)** *(update after deployment)*
+![Python](https://img.shields.io/badge/Python-3.8+-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.0+-red)
+![Platform](https://img.shields.io/badge/Platform-Mac%20%7C%20Windows%20%7C%20Linux-lightgrey)
 
-## What it measures
-| Category | What's tested |
-|---|---|
-| 🔧 Hardware | CPU speed, memory bandwidth, GPU (CUDA/MPS), disk |
-| 📚 ML Core | NumPy, Pandas, Scikit-learn, XGBoost, LightGBM |
-| 🔥 Deep Learning | PyTorch, TensorFlow, JAX — training & inference speed |
-| 🤖 LLM Stack | Transformers, llama-cpp-python, Sentence Transformers |
-| 🕵️ Agentic AI | LangChain, LangGraph, LlamaIndex, CrewAI, AutoGen |
-| 🗄️ Vector DBs | ChromaDB, FAISS, Pinecone, Qdrant |
-| 🌐 AI APIs | OpenAI, Anthropic, Google GenAI, Groq, LiteLLM |
-| 📡 Serving | FastAPI, BentoML, vLLM, ONNX Runtime |
-
-## Scoring Tiers
-| Score | Tier |
-|---|---|
-| 90–100 | 🏆 AI Research Powerhouse |
-| 75–89 | 🚀 Production AI Ready |
-| 60–74 | ✅ AI Developer Ready |
-| 40–59 | ⚡ AI Capable |
-| 0–39 | 🔋 AI Starter |
-
-## Run Locally (recommended for accurate results)
+## 🚀 Quick Start
 
 ```bash
-# Install minimal dependencies
-pip install streamlit plotly numpy
-
-# Run the app
+git clone https://github.com/Talal-Alyafai/ai-benchmark
+cd ai-benchmark
+pip install -r requirements.txt
 streamlit run app.py
 ```
 
-For full benchmark results, also install:
-```bash
-pip install scikit-learn torch xgboost transformers langchain langgraph
-pip install chromadb faiss-cpu sentence-transformers openai anthropic
-```
+## 📊 What It Measures
 
-## Deploy to Streamlit Community Cloud (free hosting)
+| Category | What's Tested |
+|---|---|
+| ⚙️ Hardware | CPU, RAM, GPU, Disk |
+| 📚 Libraries | 50+ AI/ML packages |
+| ⚡ CPU Performance | Matmul, FFT, Memory Bandwidth |
+| 🎯 ML Speed | Scikit-learn, XGBoost training |
+| 🔥 Deep Learning | PyTorch training & inference |
+| 🧠 LLM Readiness | Local LLM compatibility |
 
-1. Push this folder to a **public GitHub repo**
-2. Go to [share.streamlit.io](https://share.streamlit.io)
-3. Click **New app** → select your repo → `app.py`
-4. Click **Deploy!**
-5. Share the URL on LinkedIn 🎉
+## 🖥️ Two Modes
 
-## Share on LinkedIn
+- **Full Benchmark** — runs actual compute tests (~3 min)
+- **Quick Estimate** — enter your specs, get instant score
 
-After running the benchmark, click the **LinkedIn Post** tab for a pre-formatted post with your results and hashtags.
+## 📋 Requirements
 
-## Platform Support
-- ✅ macOS (Apple Silicon M1/M2/M3/M4 + Intel)
-- ✅ Windows 10/11
-- ✅ Ubuntu / Debian / Any Linux
+- Python 3.8+
+- 4GB RAM minimum
+- Works on Mac, Windows, Linux
 
----
-*Built with Streamlit · Share freely · #AIBenchmark*
+## 🏅 Score Tiers
+
+| Score | Tier |
+|---|---|
+| 90-100 | 🏆 AI Research Powerhouse |
+| 75-89 | 🚀 Production AI Ready |
+| 60-74 | ✅ AI Developer Ready |
+| 40-59 | ⚡ AI Capable |
+| 0-39 | 🔋 AI Starter |
+
+## 👤 Author
+
+**Talal Alyafai**
+- GitHub: [@Talal-Alyafai](https://github.com/Talal-Alyafai)
+
+## 📄 License
+
+MIT License — free to use and share
